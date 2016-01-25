@@ -1,1 +1,2 @@
+* [[DailyCheckins]]
 * [[StudyQuestions]]
