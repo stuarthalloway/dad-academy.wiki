@@ -1,2 +1,3 @@
+* [[DailyPlan]]
 * [[DailyCheckins]]
 * [[StudyQuestions]]
