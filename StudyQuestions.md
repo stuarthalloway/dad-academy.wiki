@@ -1,3 +1,9 @@
+h2. Science
+* [The Story of Science: Aristotle Leads the Way](http://www.joyhakim.com/events.htm)
+ * [[pp.1-50|SOS-1-1-50]]
+
+h2. History
+
 * [The Cartoon History of the Modern World, Part 1](http://www.larrygonick.com/titles/history/the-cartoon-history-of-the-modern-world-part-1/)
  * [[pp. 1-75|CHMW-P1-1-75]]
  * [[pp. 76-150|CHMW-P1-76-150]]
