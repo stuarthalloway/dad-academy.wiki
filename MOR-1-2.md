@@ -1,5 +1,7 @@
 ## Study Questions
+
 [The Magic of Reality: How We Know What's Really True](https://en.wikipedia.org/wiki/The_Magic_of_Reality)
+
 1. How does selective breeding work?
 1. What is "original sin"?
 1. How do radioactive isotopes work as clocks? What "zeroes" (reset) them?
