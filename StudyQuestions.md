@@ -1,4 +1,6 @@
 ## Science
+* [The Magic of Reality: How We Know What's Really True](https://en.wikipedia.org/wiki/The_Magic_of_Reality)
+ * [[ch.1-2|MOR-1-2]]
 * [The Story of Science: Aristotle Leads the Way](http://www.joyhakim.com/events.htm)
  * [[pp.1-50|SOS-1-1-50]]
 
