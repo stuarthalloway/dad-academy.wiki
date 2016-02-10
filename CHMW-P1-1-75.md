@@ -1,3 +1,5 @@
+Study questions for [The Cartoon History of the Modern World, Part 1](http://www.larrygonick.com/titles/history/the-cartoon-history-of-the-modern-world-part-1/), pp. 1-75.
+
 * Why is latitude easy to determine, while longitude is difficult?
 * How did Pizarro's meeting with Atahualpa go?
 * Describe Cortés's love life.
