@@ -1,4 +1,4 @@
-Project Goals
+### Project Goals
 
 * Learn to integrate research from a variety of sources
 * Identify ~10 important policy issues. Describe the issues and argue your views.
