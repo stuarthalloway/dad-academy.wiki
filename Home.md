@@ -1,4 +1,5 @@
 * [[DailyPlan]]
 * [[DailyCheckins]]
 * [[StudyQuestions]]
+* [[ResearchProjects]]
 * [[BonusDays]]
