@@ -12,7 +12,7 @@
  * [[pp. 76-150|CHMW-P1-76-150]]
 * [The Cartoon History of the Modern World, Part 2](http://www.larrygonick.com/titles/history/the-cartoon-history-of-the-modern-world-part-2/)
  * [[pp. 1-50|CHMW-P1-1-50]]
- * [[pp. 1-50|CHMW-P1-51-100]]
+ * [[pp. 51-100|CHMW-P1-51-100]]
 * [Story of the World](http://www.susanwisebauer.com/books/the-story-of-the-world/) 
  * [[Volume 3, pp. 1-150|SW-V3-1-150]]
  * [[Volume 3, pp. 150-200|SW-V3-150-200]]
