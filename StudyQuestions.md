@@ -3,6 +3,9 @@
  * [[ch.1-2|MOR-1-2]]
  * [[ch.3-4|MOR-3-4]]
  * [[ch.5-6|MOR-5-6]]
+ * [[ch.7-8|MOR-7-8]]
+ * [[ch.9-10|MOR-9-10]]
+ * [[ch.11-12|MOR-11-12]]
 * [The Story of Science: Aristotle Leads the Way](http://www.joyhakim.com/events.htm)
  * [[pp.1-50|SOS-1-1-50]]
 
