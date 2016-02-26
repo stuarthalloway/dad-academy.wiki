@@ -19,7 +19,8 @@
  * [[pp. 51-100|CHMW-P2-51-100]]
  * [[pp. 101-150|CHMW-P2-101-150]]
 * [A People's History of the United States](https://en.wikipedia.org/wiki/A_People%27s_History_of_the_United_States)
- * [[ch. 1|PHOS-1]]
+ * [[ch. 1|PHOUS-1]]
+ * [[ch. 2|PHOUS-2]]
 * [Story of the World](http://www.susanwisebauer.com/books/the-story-of-the-world/) 
  * [[Volume 3, pp. 1-150|SW-V3-1-150]]
  * [[Volume 3, pp. 150-200|SW-V3-150-200]]
