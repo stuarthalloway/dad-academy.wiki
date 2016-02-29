@@ -9,3 +9,4 @@ As you read this book, keep a map nearby (a web map is fine) and look at the pla
 1. Russia invaded Afghanistan in 1979. Why?
 1. Why is Sevastopol so important to Russia?
 1. Who created NATO, when, and why?
+1. Make a list of at least five questions you have, and we can discuss them at dinner.
