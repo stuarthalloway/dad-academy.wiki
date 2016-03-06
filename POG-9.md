@@ -1,4 +1,4 @@
-Study questions for [Prisoners of Geography](http://books.simonandschuster.com/Prisoners-of-Geography/Tim-Marshall/9781501121463), chapter 5.
+Study questions for [Prisoners of Geography](http://books.simonandschuster.com/Prisoners-of-Geography/Tim-Marshall/9781501121463), chapter 9.
 
 As you read this book, keep a map nearby (a web map is fine) and look at the places being discussed. You should also make a table of nations and capitals so you can keep track.
 
