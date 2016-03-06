@@ -17,6 +17,11 @@
  * [[ch.3|POG-3]]
  * [[ch.4|POG-4]]
  * [[ch.5|POG-5]]
+ * [[ch.6|POG-6]]
+ * [[ch.7|POG-7]]
+ * [[ch.8|POG-8]]
+ * [[ch.9|POG-9]]
+ * [[ch.10|POG-10]]
 
 ## History
 
