@@ -1,0 +1,1 @@
+Work your way through [Duolingo](https://www.duolingo.com) Spanish, getting 30XP per day Monday-Friday.
