@@ -8,6 +8,6 @@ As you read this book, keep a map nearby (a web map is fine) and look at the pla
 1. Who controls the Strait of Hormuz? Why does it matter?
 1. Why is Jerusalem important?
 1. What is Sykes-Picot, and what problems does it cause?
-1. Why don't we know the population of different ethnic groups in Lebanon?
+1. Why don't we know the population count of different ethnic groups in Lebanon?
 1. What is the difference between Sunni and Shia?
 1. Describe the Arabian Desert.
