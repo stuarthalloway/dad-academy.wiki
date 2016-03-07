@@ -2,3 +2,4 @@
 * [[DailyCheckins]]
 * [[StudyQuestions]]
 * [[ResearchProjects]]
+* [[Vocabulary]]
