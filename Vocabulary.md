@@ -1,6 +1,6 @@
 Vocabulary.com Practice Lists
 
-Work through these lists in order, until you have mastered each.
+Work through these lists in order, until you have mastered each. Answer at least 30 questions per day
 
 * [Words From The Martian](https://www.vocabulary.com/lists/982327#view=notes)
 * [Words From Bomb](https://www.vocabulary.com/lists/902828#view=notes)
