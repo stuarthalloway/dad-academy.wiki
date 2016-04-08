@@ -46,3 +46,6 @@
  * [[ch. 3|AWAA-3]]
  * [[ch. 4|AWAA-4]]
  * [[Vocabulary|AWAA-V]]
+* [World War II: The Definitive Visual History](http://www.dk.com/us/9781465436023-world-war-ii-the-definitive-visual-history/)
+ * [[pp. 1-30|DVHW-1-30]]
+ * [[pp. 31-60|DVHW-31-60]]
