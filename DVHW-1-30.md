@@ -4,7 +4,6 @@ Study questions for [World War II: The Definitive Visual History](http://www.dk.
 1. How quickly did the Nazis go from being outside the German government to completely controlling it?
 1. The Holocaust didn't happen all in an instant. By what legal steps did Hitler ratchet up anti-Semitism?
 1. How did the US stock market crash affect Germany?
-1. What was the night of hte lon
 1. What steps were taken after World War I to make sure a world war never happened again?
 1. How did Russia exit World War I?
 1. What was the Night of the Long Knives?
