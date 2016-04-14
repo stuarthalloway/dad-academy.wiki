@@ -49,3 +49,6 @@
 * [World War II: The Definitive Visual History](http://www.dk.com/us/9781465436023-world-war-ii-the-definitive-visual-history/)
  * [[pp. 1-30|DVHW-1-30]]
  * [[pp. 31-60|DVHW-31-60]]
+ * [[pp. 61-90|DVHW-61-90]]
+ * [[pp. 91-120|DVHW-91-120]]
+ * [[pp. 121-150|DVHW-121-150]]
