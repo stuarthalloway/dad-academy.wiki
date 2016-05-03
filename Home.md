@@ -4,6 +4,7 @@
 * [[DailyCheckins]]
 * [[StudyQuestions]]
 * [[ResearchProjects]]
+* [[WritingAssignments]]
 
 ## Resources
 * [[Duolingo]]
