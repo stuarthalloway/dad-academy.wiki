@@ -1,4 +1,4 @@
-## HBB Work Done
-1. 60 words in Vocab
-1. 60 xp Duolingo
+## HBB and the Next Week
+1. 120 words in Vocab
+1. 120 xp Duolingo
 1. Maran Chapter 7 finished
