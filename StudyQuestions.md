@@ -23,6 +23,11 @@
  * [[ch.9|POG-9]]
  * [[ch.10|POG-10]]
 
+## Biography
+
+* [Benjamin Franklin, An American Life](http://books.simonandschuster.com/Benjamin-Franklin/Walter-Isaacson/9780743258074)
+ * [[pp. 1-30|BFAL-1-30]]
+
 ## History
 
 * [The Cartoon History of the Modern World, Part 1](http://www.larrygonick.com/titles/history/the-cartoon-history-of-the-modern-world-part-1/)
