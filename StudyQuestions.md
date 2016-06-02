@@ -47,6 +47,11 @@
  * [[Volume 3, pp. 300-350|SW-V3-300-350]]
 * [Last Call: The Rise and Fall of Prohibition](http://www.danielokrent.com/)
  * [[pp. 1-30|LC-1-30]]
+ * [[pp. 31-60|LC-31-60]]
+ * [[pp. 61-90|LC-61-90]]
+ * [[pp. 91-120|LC-91-120]]
+ * [[pp. 121-150|LC-121-150]]
+ * [[pp. 151-180|LC-151-180]]
 * [A World At Arms](https://en.wikipedia.org/wiki/Gerhard_Weinberg#Major_scholarly_works)
  * [[ch. 1|AWAA-1]]
  * [[ch. 2|AWAA-2]]
