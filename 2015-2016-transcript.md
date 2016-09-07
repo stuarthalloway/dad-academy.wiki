@@ -11,7 +11,7 @@ clear written exposition:
 * Harper read books and wrote short essay answers to questions such as
   [[these|DVHW-151-180]].
 * Harper used vocabulary.com to expand her vocabulary, including lists
-  that we developed to match the books that she was reading.
+  that we developed to match the books that she was reading, e.g. this list from [[Last Call|https://www.vocabulary.com/lists/1090089]].
 * Harper learned to take notes from multiple primary sources, form her
   own arguments, and cite her references.
 
