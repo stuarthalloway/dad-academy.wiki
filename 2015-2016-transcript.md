@@ -1,7 +1,6 @@
-* 2015-2016 Academic Transcript for Harper Halloway
-* Prepared by Stuart Halloway
+This 2015-2016 academic transcript for Harper Halloway was prepared by her teacher, Stuart Halloway.
 
-# Overview
+## Overview
 
 For math, I took a traditional approach with a textbook and a large
 number of practice problems.
@@ -25,7 +24,7 @@ iterations as necessary to reach A-level work.
 I believe that Harper is ready to begin ninth grade honors courses in
 the fall of 2016.
 
-# Math
+## Math
 
 Harper completed chapters 1-8 of [[Maran Effortless Algebra|MARAN-EA]], covering:
 
@@ -37,13 +36,13 @@ Harper completed chapters 1-8 of [[Maran Effortless Algebra|MARAN-EA]], covering
 * Polynomials
 * Systems of Equations
 
-# Science
+## Science
 
 * [Every Bone Tells a Story](https://www.amazon.com/Every-Bone-Tells-Story-Discoveries/dp/1580891640) (book report) 
 * [The Magic of Reality: How We Know What's Really True](https://en.wikipedia.org/wiki/The_Magic_of_Reality) (short essay questions)
 * JavaScript programming (self study via Khan Academy)
 
-# History
+## History
 
 * Two-page bio: Benjamin Franklin
 * Two-page bio: John Stuart Mill
@@ -54,19 +53,19 @@ Harper completed chapters 1-8 of [[Maran Effortless Algebra|MARAN-EA]], covering
 * [Story of the World](http://www.susanwisebauer.com/books/the-story-of-the-world/) (short essay questions)
 * Selections from [The Words We Live By](https://www.amazon.com/Words-Live-Annotated-Constitution-Stonesong/dp/078688620X) (discussion)
 
-# Creating Writing
+## Creating Writing
 
 * Christmas present product reviews
 * The Cave of Wonders
 
-# Current Events
+## Current Events
 
 * Antonin Scalia obituary (primary sources)
 * Candidate dossier: Bernie Sanders (primary sources)
 * Candidate dossier: Donald Trump (primary sources)
 * Candidate dossier: Ted Cruz (primary sources)
 
-# World War II
+## World War II
 
 * [Bomb](https://www.amazon.com/Bomb-Build---Steal---Dangerous-Newbery-ebook/dp/B00842H6AI) (short essay questions)
 * Two-page bio: Adolph Hitler
@@ -81,7 +80,7 @@ Harper completed chapters 1-8 of [[Maran Effortless Algebra|MARAN-EA]], covering
 * [World War II: The Definitive Visual History](http://www.dk.com/us/9781465436023-world-war-ii-the-definitive-visual-history/) (short essay questions)
 * initial chapters of [A World At Arms](https://en.wikipedia.org/wiki/Gerhard_Weinberg#Major_scholarly_works) (short essay questions)
 
-# Foreign Language
+## Foreign Language
 
 In the middle of the year, Harper decided to switch from Spanish to
 German in preparation for her independent trip to Austria in the
@@ -90,7 +89,7 @@ summer of 2016. She worked on her own using DuoLingo.
 This was not a major area of focus, and I recommend that Harper begin
 with first-year German in high school.
 
-# Music
+## Music
 
 Harper took a private guitar lesson one day a week, and practiced five
 days a week on average. 
