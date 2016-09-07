@@ -65,7 +65,7 @@ Harper completed chapters 1-8 of [[Maran Effortless Algebra|MARAN-EA]], covering
 * Candidate dossier: Donald Trump (primary sources)
 * Candidate dossier: Ted Cruz (primary sources)
 
-## World War II
+## World War II in Depth
 
 * [Bomb](https://www.amazon.com/Bomb-Build---Steal---Dangerous-Newbery-ebook/dp/B00842H6AI) (short essay questions)
 * Two-page bio: Adolph Hitler
