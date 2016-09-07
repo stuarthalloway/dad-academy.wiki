@@ -9,7 +9,7 @@ For all the other subjects, I emphasized reading comprehension and
 clear written exposition:
 
 * Harper read books and wrote short essay answers to questions such as
-  [[these|DVH-151=180]].
+  [[these|DVH-151-180]].
 * Harper used vocabulary.com to expand her vocabulary, including lists
   that we developed to match the books that she was reading.
 * Harper learned to take notes from multiple primary sources, form her
