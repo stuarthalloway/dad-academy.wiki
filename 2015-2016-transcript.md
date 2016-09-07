@@ -53,10 +53,10 @@ Harper completed chapters 1-8 of [[Maran Effortless Algebra|MARAN-EA]], covering
 * [Story of the World](http://www.susanwisebauer.com/books/the-story-of-the-world/) (short essay questions)
 * Selections from [The Words We Live By](https://www.amazon.com/Words-Live-Annotated-Constitution-Stonesong/dp/078688620X) (discussion)
 
-## Creating Writing
+## Creative Writing
 
 * Christmas present product reviews
-* The Cave of Wonders
+* The Cave of Wonders (short story)
 
 ## Current Events
 
