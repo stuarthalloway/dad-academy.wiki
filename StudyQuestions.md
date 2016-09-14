@@ -23,6 +23,11 @@
  * [[ch.9|POG-9]]
  * [[ch.10|POG-10]]
 
+## Fiction
+
+* [Cryptonomicon](https://en.wikipedia.org/wiki/Cryptonomicon) [[study questions|CRYPTO]]
+
+
 ## Biography
 
 * [Benjamin Franklin, An American Life](http://books.simonandschuster.com/Benjamin-Franklin/Walter-Isaacson/9780743258074)
