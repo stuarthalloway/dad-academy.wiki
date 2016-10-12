@@ -1,1 +1,4 @@
 ## 1. Alexander Hamilton
+The first song in the musical 'Alexander Hamilton" is a basic summary of Alexander's life. He was born in the Caribbean to an unmarried couple, his father leaving when Alexander was ten. Two years later his mother became very sick and died, leaving an orphan. He moved in with a cousin, who later committed suicide, leaving him with nothing. For most this would have been the end, but Alexander kept going. He started working for his late mother's landlord, trading for things he couldn't afford. Most of the money he made was dedicated to his education. He was an avid reader and loved writing. He was very successful, in charge of a trading charter by the age of fourteen. At the age of 17, a letter Alexander wrote to his father about a hurricane garnered attention from community leaders, who collected a fund to send Alexander to the North American colonies for his education. That's when things really got going.
+
+## Aaron Burr, Sir
