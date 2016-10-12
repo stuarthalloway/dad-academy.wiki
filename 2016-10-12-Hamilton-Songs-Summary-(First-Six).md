@@ -1,17 +1,17 @@
 ## 1. Alexander Hamilton
 The first song in the musical 'Alexander Hamilton" is a basic summary of Alexander's life. He was born in the Caribbean to an unmarried couple, his father leaving when Alexander was ten. Two years later his mother became very sick and died, leaving an orphan. He moved in with a cousin, who later committed suicide, leaving him with nothing. For most this would have been the end, but Alexander kept going. He started working for his late mother's landlord, trading for things he couldn't afford. Most of the money he made was dedicated to his education. He was an avid reader and loved writing. He was very successful, in charge of a trading charter by the age of fourteen. At the age of 17, a letter Alexander wrote to his father about a hurricane garnered attention from community leaders, who collected a fund to send Alexander to the North American colonies for his education. That's when things really got going.
 
-## Aaron Burr, Sir
+## 2. Aaron Burr, Sir
 After Alexander arrived in New York, he went to see Aaron Burr. He had heard of him while at Princeton, after getting into a fight with one of Burr's friends. Alexander had wanted to do what Aaron had done: graduate in two years, then join the revolution. Alexander had said this to Aaron's friend, who looked at him like he was crazy, spurring Alexander to punch him. Alexander then went to Aaron to find out how Aaron had graduated so fast. It had been Aaron's parents' dying wish. Alexander and Aaron began talking, and Aaron gave Alexander to talk less, and smile more. Don't tell anyone what you're against or what you're for. Aaron explained that fools who run their mouths end up dead. Aaron proves his point at the entrance of Hercules Mulligan, John Laurens and Marquis de Lafayette, who behaved like teenage boys, eager for war.
 
-## My Shot
+## 3. My Shot
 This song is of Alexander's determination to do well. Despite being young and an orphan, he was determined to do well, and take all the opportunities he could. He wanted a scholarship to King's College, which would have hard for him to get. Despite his brains, he was born out of wedlock, which many schools wouldn't accept. Despite not having much and not being noticed, Alexander was determined to get a good education, and go as far as he could in life. He wanted to do his part in the Revolutionary War. With his new friends (Laurens, Lafayette, Mulligan) joining him, what could possibly go wrong? Aaron Burr agreed with them, but was more cautious about what he said, as he didn't want to get killed. Alexander didn't seem to care, willing to give his life to the cause. 
 
-## The Story of Tonight
+## 4. The Story of Tonight
 This is another song of dedication to freedom. Even though no one knows them yet, Hamilton, Lafayette, Mulligan and Laurens are going to make history, and stories will be told of that night.
 
-## The Schulyer Sisters
+## 5. The Schulyer Sisters
 This song introduces the Shulyer sisters. Phillip Shulyer is a rich man, and goes downtown for business and to talk to people, but his three daughters, Peggy, Angelica and Eliza sneak into the city to watch the guys at work. They aren't supposed to being doing this, but they sneak out anyway. The Revolution was starting, and Phillip wanted to go to war. Enter Aaron Burr, in the city looking at girls, who have money but would willingly have sex with him. Burr begins hitting on Angelica. Angelica, Eliza and Peggy don't take that too well, all three being feminists. The girls wanted to add that all women are created equal to the Declaration of Independence. 
 
-## Farmer Refuted
+## 6. Farmer Refuted
 Enter Samuel Seabury, presenting "Free Thoughts on the Proceedings of Continental Congress", against the Revolution, against war. He doesn't agree with the Congress, and doesn't want them speaking for him.
