@@ -3,7 +3,7 @@
 
 ## My Questions
 1. I don't know why Ronald Reagan was interviewing Bobby. (p. 109-110)
-1. Why did Reagan think Bobby would provide a moral booster to other marines headed to Guadalcanal? He clearly went through a lot, you can expect to hear some upsetting stuff from him. (p. 110)
+1. Why did the US government think Bobby would provide a moral booster to other marines headed to Guadalcanal? He clearly went through a lot, you can expect to hear some upsetting stuff from him. (p. 110)
 1. Maybelline existed in the 1940's? (p. 110)
 1. What did Bobby do to make him a war hero? (p. 110)
 1. What's a foreman? (p. 111)
