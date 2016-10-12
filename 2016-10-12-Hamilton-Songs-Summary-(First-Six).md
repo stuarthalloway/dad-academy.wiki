@@ -10,4 +10,6 @@ This song is of Alexander's determination to do well. Despite being young and an
 ## The Story of Tonight
 This is another song of dedication to freedom. Even though no one knows them yet, Hamilton, Lafayette, Mulligan and Laurens are going to make history, and stories will be told of that night.
 
-##
+## The Schulyer Sisters
+This song introduces the Shulyer sisters. Phillip Shulyer is a rich man, and goes downtown for business and to talk to people, but his three daughters, Peggy, Angelica and Eliza sneak into the city to watch the guys at work. They aren't supposed to being doing this, but they sneak out anyway. The Revolution was starting, and Phillip wanted to go to war. Enter Aaron Burr, in the city looking at girls, who have money but would willingly have sex with him. Burr begins hitting on Angelica. Angelica, Eliza and Peggy don't take that too well, all three being feminists. The girls wanted to add that all women are created equal to the Declaration of Independence. 
+
