@@ -13,3 +13,5 @@ This is another song of dedication to freedom. Even though no one knows them yet
 ## The Schulyer Sisters
 This song introduces the Shulyer sisters. Phillip Shulyer is a rich man, and goes downtown for business and to talk to people, but his three daughters, Peggy, Angelica and Eliza sneak into the city to watch the guys at work. They aren't supposed to being doing this, but they sneak out anyway. The Revolution was starting, and Phillip wanted to go to war. Enter Aaron Burr, in the city looking at girls, who have money but would willingly have sex with him. Burr begins hitting on Angelica. Angelica, Eliza and Peggy don't take that too well, all three being feminists. The girls wanted to add that all women are created equal to the Declaration of Independence. 
 
+## Farmer Refuted
+Enter Samuel Seabury, presenting "Free Thoughts on the Proceedings of Continental Congress", against the Revolution, against war. He doesn't agree with the Congress, and doesn't want them speaking for him.
