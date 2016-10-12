@@ -8,4 +8,6 @@ After Alexander arrived in New York, he went to see Aaron Burr. He had heard of 
 This song is of Alexander's determination to do well. Despite being young and an orphan, he was determined to do well, and take all the opportunities he could. He wanted a scholarship to King's College, which would have hard for him to get. Despite his brains, he was born out of wedlock, which many schools wouldn't accept. Despite not having much and not being noticed, Alexander was determined to get a good education, and go as far as he could in life. He wanted to do his part in the Revolutionary War. With his new friends (Laurens, Lafayette, Mulligan) joining him, what could possibly go wrong? Aaron Burr agreed with them, but was more cautious about what he said, as he didn't want to get killed. Alexander didn't seem to care, willing to give his life to the cause. 
 
 ## The Story of Tonight
-This is another song of dedication to freedom. 
+This is another song of dedication to freedom. Even though no one knows them yet, Hamilton, Lafayette, Mulligan and Laurens are going to make history, and stories will be told of that night.
+
+##
