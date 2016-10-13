@@ -9,3 +9,9 @@ The Winter Ball introduces Hamilton's female relations. Hamilton and his friends
 
 ## 10. Helpless
 Indeed once of the Schulyer sisters falls for Alexander: Eliza. Eliza usually wasn't one to grab the spotlight, but she quickly falls for Alexander, telling her sister Angelica that this guy is hers. Angelica brings Alexander over to Eliza, telling Alexander she's going to change his life. Eliza introduces herself, and that's when it started. A week later, Eliza is writing letters to Alexander, but is having some problems with Angelica, who also wants Alexander. Two weeks later Alexander asks Philip Schulyer for his blessing in marriage, which he gives. Alexander proposes, and despite his lack of wealth and nothing background, Eliza agrees, and they get married.
+
+## 11. Satisfied
+this is a song sung by Angelica Schulyer at Alexander and Eliza's wedding. Although Angelica starts out with her best wishes to the couple, she goes on into her own desires to be with Hamilton, and about how she's going to get him to be with her.
+
+## 12. The Story of Tonight (Reprise)
+A reprise of "The Story of Tonight" at Alexander and Eliza's wedding. Aaron Burr comes to congratulate Alexander, and he and Alexander talk about their jobs in the war. Aaron reveals that he has a girl, but she's married to a British officer. 
