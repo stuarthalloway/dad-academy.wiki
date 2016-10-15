@@ -1,1 +1,2 @@
-##
+## 13. Wait For It
+This is a song sung by Aaron Burr about his relationship with a woman named Theodosia, the wife of a British officer. Her husband is fighting in Georgia, while Aaron is with Theodosia. The song describes how Aaron doesn't care that Theodosia is married to a British officer. He loves her regardless, and is willing to wait for her. And the waiting works, Theodosia is loyal to Patriots despite her background. 
