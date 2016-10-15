@@ -3,3 +3,5 @@ This is a song sung by Aaron Burr about his relationship with a woman named Theo
 
 ## 14. Stay Alive
 'Stay Alive' is well named, highlighting the struggles the Patriots faced due to weather, lack of supplies and lack of men. Local merchants only took British money, so they couldn't buy anything. Washington turns to Hamilton with a plan of attack. "I have a plan. Attack." (I'm so sorry I couldn't help it. The plan was to attack the British, not to engage them. Ambush them, kill them, then hightail it outta there. Hamilton's friends part ways; Mulligan goes back to New York and his apprenticeship, Lafayette seeks aid from the French, and Laurens stays with Hamilton. However,Washington chooses Charles Lee to be his second-in-command, instead of Hamilton. Lee quickly fails, and Washington calls Hamilton, Lafayette and Laurens back in. All three men think Lee is a coward and should be punished, but Hamilton refuses to do anything as he is under direct orders not to. However, Laurens will.
+
+## 15. Ten Duel Commandments
