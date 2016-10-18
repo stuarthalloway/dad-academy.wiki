@@ -1,0 +1,2 @@
+## 15. That Would Be Enough
+This is a duet between Eliza and Alexander. Washington sent Hamilton home, after Hamilton got in a fight. Eliza was also pregnant at the time, and had sent a letter to Washington asking him to send Hamilton home. Alex wanted to go back to war, to provide for her, but Eliza just wanted him home and alive.
