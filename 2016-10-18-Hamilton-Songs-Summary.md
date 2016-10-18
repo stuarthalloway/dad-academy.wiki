@@ -12,3 +12,6 @@ This song starts between Hamilton and Lafayette, discussing what they will do af
 
 ## 19. What Comes Next?
 This is a song sung by King George. The Patriots had won the war, and King George wasn't happy. He described how hard the Americans were going to have it, and how they didn't know how hard it was to rule. 
+
+## 20. Dear Theodosia
+Aaron Burr and Alexander Hamilton both just had kids, Theodosia and Phillip, respectively. This is a song sung by Aaron and Alexender, of their love, pride, and dedication to their kids.
