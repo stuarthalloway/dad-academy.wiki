@@ -9,3 +9,6 @@ This is a song sung by George Washington to Alexander Hamilton, cautioning Alexa
 
 ## 18. Yorktown (The World Turned Upside Down)
 This song starts between Hamilton and Lafayette, discussing what they will do after the war. Lafayette would go back to France and get independence for his country.  Hamilton and Lafayette part ways, and Hamilton leads his men to battle, this time with a goal other than dying for glory: to go home and meet his son. The song then introduces Hercules Mulligan once again, he had been working as a spy for the Patriots. The rest  song describes that Battle at Yorktown. 
+
+## 19. What Comes Next?
+This is a song sung by King George. The Patriots had won the war, and King George wasn't happy. He described how hard the Americans were going to have it, and how they didn't know how hard it was to rule. 
