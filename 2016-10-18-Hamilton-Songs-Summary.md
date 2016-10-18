@@ -6,3 +6,6 @@ Marie-Joseph Paul Yves Roch Gilbert du Motier, Marquis de Lafayette was his full
 
 ## 17. History Has Its Eyes on You
 This is a song sung by George Washington to Alexander Hamilton, cautioning Alexander to the effects of everything Alexander may do. When you lead an army, you are bound to make mistakes, and those mistakes are out there for all to see, so you must be careful.
+
+## 18. Yorktown (The World Turned Upside Down)
+This song starts between Hamilton and Lafayette, discussing what they will do after the war. Lafayette would go back to France and get independence for his country.  Hamilton and Lafayette part ways, and Hamilton leads his men to battle, this time with a goal other than dying for glory: to go home and meet his son. The song then introduces Hercules Mulligan once again, he had been working as a spy for the Patriots. The rest  song describes that Battle at Yorktown. 
