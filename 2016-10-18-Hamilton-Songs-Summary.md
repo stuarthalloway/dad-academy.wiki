@@ -25,3 +25,4 @@ The song starts out as a court case about the innocence of Levi Weeks, and quick
 This song introduces Thomas Jefferson, who had been in France. He gets a letter from Washington asking him to be the Secretary of State, and he accepts. As soon as Jefferson arrives, James Madison approaches him with complaints about Alexander Hamilton. 
 
 ## 23. Cabinet Battle #1
+This is a song is a cabinet meeting, the issue on the table being Secretary Hamilton's pan to assume state debt and establish a state bank, Hamilton being for it (duh), and Jefferson against it. The song sets the basis for Hamilton and Jefferson's relationship. Jefferson shoots down Hamilton's idea, and Hamilton fights back, but not in the best way. Washington calls him aside and talks to him about what's happening, and how he should act differently. 
