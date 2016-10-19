@@ -23,3 +23,5 @@ The song starts out as a court case about the innocence of Levi Weeks, and quick
 
 ## 22. What'd I Miss
 This song introduces Thomas Jefferson, who had been in France. He gets a letter from Washington asking him to be the Secretary of State, and he accepts. As soon as Jefferson arrives, James Madison approaches him with complaints about Alexander Hamilton. 
+
+## 23. Cabinet Battle #1
