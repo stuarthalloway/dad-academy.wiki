@@ -21,3 +21,6 @@ This is a duet between Washington and Hamilton. Jefferson had resigned from his 
 
 ## 33. I Know Him
 Another song sung by King George, the King is shocked that George Washington is stepping down, and possibly even more shocked the John Adams was running. The king had met Adams, and was sure Adams would be crushed under the pressure.
+
+## 34. The Adams Administration
+As most songs introduced by Burr are going, Burr is insulting Hamilton. Butt introduces the Adams Administration. John Adams is the new president, with Thomas Jefferson being the runner-up, making him vice president (nowadays president and vice president are run separately). Adams fires Hamilton, privately calling him a "creole bastard". Hamilton's issued response was ... less than pleasant. Madison, Jefferson and Burr are thrilled that Hamilton is out of office, and that he holds no power.
