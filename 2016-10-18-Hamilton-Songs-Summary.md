@@ -26,3 +26,6 @@ This song introduces Thomas Jefferson, who had been in France. He gets a letter 
 
 ## 23. Cabinet Battle #1
 This is a song is a cabinet meeting, the issue on the table being Secretary Hamilton's pan to assume state debt and establish a state bank, Hamilton being for it (duh), and Jefferson against it. The song sets the basis for Hamilton and Jefferson's relationship. Jefferson shoots down Hamilton's idea, and Hamilton fights back, but not in the best way. Washington calls him aside and talks to him about what's happening, and how he should act differently. 
+
+## 24. Take A Break
+'Take A Break' is a song sung by Eliza encouraging Alexander to take a break from work to spend time with his family. Eliza wants to go to visit her father for the summer, Angelica would be going too, but Hamilton couldn't. He was working on putting his plan through Congress.
