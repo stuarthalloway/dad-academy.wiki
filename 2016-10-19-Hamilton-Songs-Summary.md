@@ -18,3 +18,6 @@ This song starts out with Burr saying it must be nice to have Washington on your
 
 ## 32. One Last Time
 This is a duet between Washington and Hamilton. Jefferson had resigned from his position in order to run for President. Hamilton is confident that Washington can beat Jefferson, but Washington decided to step down, and not run. Washington wants to sit down with Hamilton, have a drink, one last time. Hamilton is confused as to why Washington wanted to step down. Washington wanted to speak to Hamilton about neutrality. Washington wanted to warn Hamilton against partisan fighting. Washington told Hamilton to "pick up a pen, start writing". He wanted to give Hamilton advice, but Hamilton wasn't having it. Hamilton wanted Washington to stay in office, but Washington refused. Washington just wanted to say goodbye, one last time.
+
+## 33. I Know Him
+Another song sung by King George, the King is shocked that George Washington is stepping down, and possibly even more shocked the John Adams was running. The king had met Adams, and was sure Adams would be crushed under the pressure.
