@@ -24,3 +24,6 @@ Another song sung by King George, the King is shocked that George Washington is 
 
 ## 34. The Adams Administration
 As most songs introduced by Burr are going, Burr is insulting Hamilton. Butt introduces the Adams Administration. John Adams is the new president, with Thomas Jefferson being the runner-up, making him vice president (nowadays president and vice president are run separately). Adams fires Hamilton, privately calling him a "creole bastard". Hamilton's issued response was ... less than pleasant. Madison, Jefferson and Burr are thrilled that Hamilton is out of office, and that he holds no power.
+
+## 35. We Know
+This song is Jefferson, madison and Burr confronting Hamilton about his checks and payments towards James Reynolds. Jefferson, Madison and Burr accuse him of embezzling government funds, saying this will be the end of Hamilton's career. Hamilton believes the trio have no information on him, and that if he proves that he never broke the law, the information would never have to get out. As it turns out, the trio had James Reynolds's letter to Hamilton. Hamilton defends himself, saying that he never spent any money paying Reynolds that wasn't his. The trio leave at that, but Burr makes it clear he would use this as blackmail.
