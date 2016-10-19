@@ -16,4 +16,7 @@ This is a song sung by King George. The Patriots had won the war, and King Georg
 ## Songs for today
 
 ## 20. Dear Theodosia
-Aaron Burr and Alexander Hamilton both just had kids, Theodosia and Phillip, respectively. This is a song sung by Aaron and Alexender, of their love, pride, and dedication to their kids.
+Aaron Burr and Alexander Hamilton both just had kids, Theodosia and Phillip, respectively. This is a song sung by Aaron and Alexander, of their love, pride, and dedication to their kids.
+
+## 21. Non-Stop
+The song starts out as a court case about the innocence of Levi Weeks, and quickly turns into an argument between Burr and Hamilton. Burr thinks Hamilton speaks his mind too much. Later on in the song Hamilton approaches Burr, asking him for help in a legal matter, the matter being the new U.S. Constitution. Burr immediately refused, scared about what would happen to his reputation if it fell through. 
