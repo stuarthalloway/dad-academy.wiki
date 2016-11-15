@@ -1,3 +1,5 @@
+[[Answers|https://github.com/stuarthalloway/dad-academy/wiki/2016-11-10-Pax-(p.-161-)]]
+
 ### ch. 1
 
 * What terrible thing happens to begin the story, and how does the author draw you in immediately?
