@@ -4,3 +4,8 @@
 
 
 ## Questions
+1. 
+1. What happened to the fifth Benedict Arnold?
+1. What happened to Benedict's family?
+1. What was the Boles incident?
+1. 
