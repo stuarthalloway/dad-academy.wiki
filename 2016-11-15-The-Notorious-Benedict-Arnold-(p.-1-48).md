@@ -8,4 +8,5 @@
 1. What happened to the fifth Benedict Arnold?
 1. What happened to Benedict's family?
 1. What was the Boles incident?
-1. 
+1. Who was Ethan Allen?
+1. 32
