@@ -9,4 +9,7 @@
 1. What happened to Benedict's family?
 1. What was the Boles incident?
 1. Who was Ethan Allen?
-1. 32
+1. How was Fort Ticonderoga taken, and what happened after?
+1. Why did the Americans need to capture the warship George?
+1. (Also from Trouble at Fort Ti) How did Benedict lose command of the forts?
+1. Who is John Andre, and why was he important?
