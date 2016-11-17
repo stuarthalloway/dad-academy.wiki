@@ -4,4 +4,5 @@
 1. What happened to the Dead River?
 1. What happened to the rest of Arnold's men? How did they survive, and what did they use for food?
 1. What happened to John Andre, and how did it differ from the standard rules of war?
+1. The people of Quebec sided with the British, and Arnold quickly realized that he wouldn't be able to take Quebec. Where there any upsides to this situation?
 1. 
