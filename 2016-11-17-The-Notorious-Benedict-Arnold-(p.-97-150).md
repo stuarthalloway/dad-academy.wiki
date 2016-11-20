@@ -10,6 +10,11 @@
 1. How was Arnold the last man out of Canada?
 1. How did Arnold try to help the American soldiers fleeing Quebec, and what went wrong? What was the result of the failure? Was Arnold's plan well thought out?
 
-## Arnold's Motley Crew (p. 118-
+## Arnold's Motley Crew (p. 118-125)
 1. What happened between Moses Hazen and Benedict Arnold?
+1. Why was Arnold forgiven for his temper and attitude?
+1. Who was Jacobus Wyncoop, and what problems did he cause?
 
+
+## Other
+What happened to certain minor characters
