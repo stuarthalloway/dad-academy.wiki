@@ -1,6 +1,4 @@
 ## Unfinished Work from 11-28-16
-11-29-16
-Questions:
 1. Why did settlers start moving to to North America?
 1. What was the Mayflower Compact, and how did it influence the actions of future colonies?
 1. What influenced the Revolutionary War?
