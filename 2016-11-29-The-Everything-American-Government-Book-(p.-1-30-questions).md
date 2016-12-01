@@ -16,3 +16,16 @@ The Connecticut Plan
 1. What did the constitution say about slavery?
 1. Who was allowed to vote for members of congress?
 1. What do sections 1,2, and 3 of Article 1 establish?
+
+## Work for 11-29-16
+1. Why do scholars consider sections 7 through 10 of Article 1 as the most important in the Constitution?
+1. What are the three most important Clauses in section 8 of Article 1? (counts as three)
+1. What are some important powers the frames denied Congress?
+1. What does the second article of the Constitution do?
+1. What does Section 1 of Article II establish?
+1. What does section 2 establish?
+1. What do the last two sections of Article 2 establish?
+1. What does Article III do?
+1. What does Article 4 do?
+1. What does  Article 5 do?
+1. What does Article 6 do?
