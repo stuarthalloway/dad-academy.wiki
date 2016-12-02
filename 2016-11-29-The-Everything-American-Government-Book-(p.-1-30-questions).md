@@ -31,4 +31,4 @@ The Connecticut Plan
 1. What does Article 6 do?
 1. Following the Declaration of Independence, the states began adopting new state constitutions, and Bills of Rights. Some of the rights are included in the U.S. Constitution’s Bill of Rights. What are they?
 1. How was the Bill of Rights created?
-
+1. What are the eleven amendments in the Bill of Rights?
