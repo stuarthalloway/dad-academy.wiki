@@ -1,4 +1,4 @@
-## Unfinished Work from 11-28-16
+## Unfinished Work from 11-28-16 (Pages 1-15)
 1. Why did settlers start moving to to North America?
 1. What was the Mayflower Compact, and how did it influence the actions of future colonies?
 1. What influenced the Revolutionary War?
@@ -17,7 +17,7 @@ The Connecticut Plan
 1. Who was allowed to vote for members of congress?
 1. What do sections 1,2, and 3 of Article 1 establish?
 
-## Work for 11-29-16
+## Work for 11-29-16 (Pages 15-33)
 1. Why do scholars consider sections 7 through 10 of Article 1 as the most important in the Constitution?
 1. What are the three most important Clauses in section 8 of Article 1? (counts as three)
 1. What are some important powers the frames denied Congress?
