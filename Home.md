@@ -5,6 +5,7 @@
 * [[StudyQuestions]]
 * [[ResearchProjects]]
 * [[WritingAssignments]]
+* [[HowToParaphrase]]
 
 ## Resources
 * [[Duolingo]]
