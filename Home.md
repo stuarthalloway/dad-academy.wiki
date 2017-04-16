@@ -5,8 +5,13 @@
 * [[StudyQuestions]]
 * [[ResearchProjects]]
 * [[WritingAssignments]]
-* [[HowToParaphrase]]
 
 ## Resources
+
 * [[Duolingo]]
 * [[Vocabulary]]
+
+## Results
+
+* [[2015-2016-transcript]]
+* [[2016-2017-transcript]]
