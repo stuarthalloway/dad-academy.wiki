@@ -50,6 +50,7 @@
  * [[Volume 3, pp. 150-200|SW-V3-150-200]]
  * [[Volume 3, pp. 250-300|SW-V3-250-300]]
  * [[Volume 3, pp. 300-350|SW-V3-300-350]]
+ * [[Volume 4, chs. 1-5|SW-V4-ch-1-5]]
 * [Last Call: The Rise and Fall of Prohibition](http://www.danielokrent.com/)
  * [[pp. 1-30|LC-1-30]]
  * [[pp. 31-60|LC-31-60]]
